@@ -1,0 +1,61 @@
+teacher_id,name,skills,max_students,current_students
+1,Dr. Ali,"machine learning, deep learning, python, tensorflow, keras",5,5
+2,Dr. Sara,"databases, sql, data engineering, bigquery, etl",4,3
+3,Dr. Amine,"computer vision, pytorch, ai, image processing, opencv",3,0
+4,Dr. Leila,"natural language processing, transformers, huggingface, nlp, text mining",4,1
+5,Dr. Omar,"web development, javascript, react, node.js, html, css",5,4
+6,Dr. Amina,"cloud computing, aws, gcp, azure, kubernetes, docker",4,3
+7,Dr. Sami,"cybersecurity, network security, cryptography, penetration testing, ethical hacking",3,3
+8,Dr. Lina,"data analytics, business intelligence, tableau, power bi, statistics",5,4
+9,Dr. Houssem,"reinforcement learning, robotics, python, gym, control systems",3,2
+10,Dr. Nadia,"software engineering, oop, java, c++, design patterns, agile methodologies",4,1
+11,Dr. Walid,"mobile development, android, ios, flutter, swift, kotlin",5,2
+12,Dr. Rania,"big data, spark, hadoop, scala, kafka, streaming",4,3
+13,Dr. Mehdi,"ai ethics, explainable ai, fairness, bias detection",2,0
+14,Dr. Fatma,"bioinformatics, genomics, r, python, sequence analysis",3,2
+15,Dr. Karim,"operating systems, linux, unix, concurrency, process management",4,3
+16,Dr. Yasmine,"computer graphics, opengl, 3d modeling, shaders, c++",3,0
+17,Dr. Tarek,"embedded systems, iot, microcontrollers, arduino, raspberry pi",4,2
+18,Dr. Salma,"human-computer interaction, ux design, usability testing, prototyping",5,1
+19,Dr. Nabil,"algorithms, data structures, complexity, problem solving",4,1
+20,Dr. Amel,"mathematics for cs, linear algebra, probability, discrete math, calculus",5,3
+21,Dr. Zohra,"cloud architecture, devops, terraform, ansible, ci/cd",4,2
+22,Dr. Fares,"natural sciences computing, climate modeling, hpc, python",3,0
+23,Dr. Hiba,"quantum computing, quantum algorithms, qiskit, linear algebra",2,0
+24,Dr. Malek,"parallel computing, distributed systems, mpi, spark",3,1
+25,Dr. Marwa,"data visualization, matplotlib, seaborn, d3.js, storytelling",5,4
+26,Dr. Rachid,"ai for healthcare, medical imaging, signal processing, deep learning",3,1
+27,Dr. Sonia,"data mining, clustering, association rules, python, r",4,3
+28,Dr. Ayoub,"financial data analytics, risk modeling, python, r",3,0
+29,Dr. Ines,"social network analysis, graph theory, neo4j, networkx",3,1
+30,Dr. Kais,"time series analysis, forecasting, arima, lstm, econometrics",4,3
+31,Dr. Imen,"robotics, control, sensors, path planning, slam",3,0
+32,Dr. Ghada,"ai in education, adaptive learning, recommender systems",4,1
+33,Dr. Adel,"game development, unity, unreal engine, c#, c++",3,2
+34,Dr. Lotfi,"augmented reality, vr, 3d modeling, immersive systems",3,0
+35,Dr. Dorsaf,"ethics in technology, privacy, digital law, governance",2,1
+36,Dr. Maher,"blockchain, cryptocurrency, smart contracts, solidity",3,2
+37,Dr. Sahar,"applied statistics, hypothesis testing, r, spss",5,2
+38,Dr. Sofiene,"signal processing, audio analysis, matlab, python",3,1
+39,Dr. Hager,"ai in agriculture, satellite data, precision farming",3,1
+40,Dr. Chaker,"mobile robotics, drones, embedded ai, control",3,2
+41,Dr. Noura,"ai project management, agile, scrum, devops",4,2
+42,Dr. Skander,"cyber-physical systems, iot security, cryptography",3,2
+43,Dr. Rym,"psychology and ai, affective computing, emotion recognition",2,0
+44,Dr. Ahmed,"high-performance computing, gpu programming, cuda",3,1
+45,Dr. Dali,"physics simulations, numerical methods, c++, fortran",2,1
+46,Dr. Khaled,"industrial engineering, optimization, operations research",3,1
+47,Dr. Saida,"linguistics, computational linguistics, text analytics",3,1
+48,Dr. Monia,"ai in finance, fraud detection, anomaly detection",3,2
+49,Dr. Ramzi,"digital signal processing, rf systems, communications",3,1
+50,Dr. Amal,"scientific computing, numerical linear algebra, matlab",4,2
+51,Dr. Yassine,"security engineering, malware analysis, reverse engineering",3,1
+52,Dr. Nour,"ai for transportation, smart cities, optimization",4,2
+53,Dr. Fethi,"software testing, qa, selenium, test automation",4,2
+54,Dr. Wafa,"ai in law, legaltech, natural language processing",2,0
+55,Dr. Oussama,"bio-inspired computing, genetic algorithms, swarm intelligence",3,1
+56,Dr. Naceur,"autonomous systems, ai safety, formal methods",2,0
+57,Dr. Houda,"applied mathematics, optimization, numerical analysis",5,2
+58,Dr. Tahar,"digital twins, iot, simulation modeling, python",3,1
+59,Dr. Ikram,"cloud-native applications, microservices, service mesh",4,2
+60,Dr. Samiha,"ai in art, generative ai, creative computing, gans",2,1

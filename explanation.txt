@@ -1,0 +1,58 @@
+def load_teachers () 
+    Loads teacher information from teachers2.csv.
+
+    Cleans up the skills field into a lowercase list.
+
+    Adds tracking for max_students (capacity) and current_students (already assigned).
+
+    Returns a Python list of teacher dictionaries.
+
+def save_teachers(teachers)
+    Writes updated teacher data (including current student count) back into the CSV.
+
+    Keeps the dataset consistent after assigning students.
+
+def get_db()
+    Opens a connection to the SQLite database (submissions.db).
+
+    If it doesn’t exist, calls init_db() to create tables.
+
+    Uses Flask’s g object to reuse the same DB connection per request.
+
+def init_db(db)
+    creates the two main tables 
+
+def close_connection(exception)
+    Ensures the SQLite connection is closed at the end of each Flask request.
+
+def extract_features_with_groq(description, tools)
+    Sends the student’s project description to Groq’s LLM.
+
+    Asks the model to extract skills and tools in JSON.
+
+    Parses the response safely with regex & json.loads.
+
+    Returns the results in a dictionnary
+
+def suggest_teachers(features, teachers, top_n=2, w_skill=1.0, w_tool=0.5)
+
+    Matches a student to the best teachers based on:
+
+        Skills overlap (higher weight).
+
+        Tools overlap (lower weight).
+
+    Skips teachers who are already at full capacity.
+
+    Picks the top N teachers (default = 2).
+
+    Updates their current_students count and saves back to CSV.
+
+def process_submission_row(db, row_id)
+    Takes a student submission and fully processes it:
+
+    Extracts features.
+
+    Suggests teachers.
+
+    Saves processed results in both SQLite & data_pipeline.csv.
